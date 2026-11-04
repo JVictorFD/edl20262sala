@@ -33,3 +33,8 @@ Também é possível executar qualquer aplicação informando a classe principal
 ```bash
 mvn compile exec:java -Dexec.mainClass=br.com.edl20262.aplicacoes.ListaDemoApplication
 ```
+
+- Arvore:
+```bash
+mvn compile exec:java -Dexec.mainClass=br.com.edl20262.aplicacoes.DemoArvoreApplication
+```
